@@ -27,10 +27,13 @@ def mae(predict, actual):
     >>> float(mae(predict,actual))
     0.0
     """
+    #convert both inputs into numpy array
     predict = np.array(predict)
     actual = np.array(actual)
 
+    #absoulte difference
     difference = abs(predict - actual)
+    #the score of these errors is the mae   
     score = difference.mean()
 
     return score
